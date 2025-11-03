@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnUpdate" type="id" />
+    <item name="btnChangePassword" type="id" />
+    <item name="imageAvatar" type="id" />
+</resources>
